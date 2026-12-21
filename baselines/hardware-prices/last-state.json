@@ -1,0 +1,627 @@
+{
+  "last_run": "2026-12-20 12:18-12:40 Asia/Shanghai",
+  "baseline_file": "baseline-2026-12-20.json",
+  "items": {
+    "dram_spot_ddr5_16gb": {
+      "price": 51.333,
+      "currency": "USD",
+      "spec": "DDR5 16Gb (2Gx8) 4800/5600",
+      "source_url": "https://www.trendforce.cn/price/dram/dram_spot",
+      "data_date": "2026-12-18 18:10 Asia/Shanghai"
+    },
+    "dram_spot_ddr5_16gb_ett": {
+      "price": 30.15,
+      "currency": "USD",
+      "spec": "DDR5 16Gb (2Gx8) eTT",
+      "source_url": "https://www.trendforce.cn/price/dram/dram_spot",
+      "data_date": "2026-12-18 18:10 Asia/Shanghai"
+    },
+    "dram_spot_ddr4_16gb": {
+      "price": 67,
+      "currency": "USD",
+      "spec": "DDR4 16Gb (2Gx8) 3200",
+      "source_url": "https://www.trendforce.cn/price/dram/dram_spot",
+      "data_date": "2026-12-18 18:10 Asia/Shanghai"
+    },
+    "dram_spot_ddr4_16gb_ett": {
+      "price": 10.5,
+      "currency": "USD",
+      "spec": "DDR4 16Gb (2Gx8) eTT",
+      "source_url": "https://www.trendforce.cn/price/dram/dram_spot",
+      "data_date": "2026-12-18 18:10 Asia/Shanghai"
+    },
+    "dram_spot_ddr4_8gb": {
+      "price": 39,
+      "currency": "USD",
+      "spec": "DDR4 8Gb (1Gx8) 3200",
+      "source_url": "https://www.trendforce.cn/price/dram/dram_spot",
+      "data_date": "2026-12-18 18:10 Asia/Shanghai"
+    },
+    "dram_spot_ddr4_8gb_ett": {
+      "price": 4.46,
+      "currency": "USD",
+      "spec": "DDR4 8Gb (1Gx8) eTT",
+      "source_url": "https://www.trendforce.cn/price/dram/dram_spot",
+      "data_date": "2026-12-18 18:10 Asia/Shanghai"
+    },
+    "dram_module_spot_ddr5_udimm_16gb_4800/5600": {
+      "price": 243.667,
+      "currency": "USD",
+      "spec": "DDR5 UDIMM 16GB 4800/5600",
+      "source_url": "https://www.trendforce.cn/price/dram/dram_spot",
+      "data_date": "2026-12-07 14:40 Asia/Shanghai"
+    },
+    "dram_module_spot_ddr5_rdimm_32gb_4800/5600": {
+      "price": 1365,
+      "currency": "USD",
+      "spec": "DDR5 RDIMM 32GB 4800/5600",
+      "source_url": "https://www.trendforce.cn/price/dram/dram_spot",
+      "data_date": "2026-12-07 14:40 Asia/Shanghai"
+    },
+    "dram_module_spot_ddr4_udimm_16gb_3200": {
+      "price": 162.356,
+      "currency": "USD",
+      "spec": "DDR4 UDIMM 16GB 3200",
+      "source_url": "https://www.trendforce.cn/price/dram/dram_spot",
+      "data_date": "2026-12-07 14:40 Asia/Shanghai"
+    },
+    "dram_contract_2hoct_ddr5_8gb_so-dimm": {
+      "price": 165,
+      "currency": "USD",
+      "spec": "DDR5 8GB SO-DIMM",
+      "source_url": "https://www.trendforce.cn/price/dram/dram_spot",
+      "data_date": "2026-10-30 15:00 Asia/Shanghai"
+    },
+    "dram_contract_2hoct_ddr4_16gb_so-dimm": {
+      "price": 310,
+      "currency": "USD",
+      "spec": "DDR4 16GB SO-DIMM",
+      "source_url": "https://www.trendforce.cn/price/dram/dram_spot",
+      "data_date": "2026-10-30 15:00 Asia/Shanghai"
+    },
+    "dram_contract_2hoct_ddr4_8gb_so-dimm": {
+      "price": 170,
+      "currency": "USD",
+      "spec": "DDR4 8GB SO-DIMM",
+      "source_url": "https://www.trendforce.cn/price/dram/dram_spot",
+      "data_date": "2026-10-30 15:00 Asia/Shanghai"
+    },
+    "dram_contract_2hoct_ddr4_8gb_1gx8": {
+      "price": 27.5,
+      "currency": "USD",
+      "spec": "DDR4 8Gb 1Gx8",
+      "source_url": "https://www.trendforce.cn/price/dram/dram_spot",
+      "data_date": "2026-10-30 15:00 Asia/Shanghai"
+    },
+    "dram_contract_nov_ddr4_8gb": {
+      "price": 28,
+      "currency": "USD",
+      "spec": "PC DRAM DDR4 8Gb 1Gx8 (commodity)",
+      "source_url": "https://en.sedaily.com/market/2026/11/30/dram-price-growth-slows-to-18-percent-in-november-as-nand",
+      "data_date": "2026-11-30"
+    },
+    "cfm_dram_ddr5_16gb_major": {
+      "price": 46,
+      "currency": "USD",
+      "spec": "DDR5 16Gb Major",
+      "source_url": "https://www.chinaflashmarket.com/pricecenter",
+      "data_date": "2026-12-15 11:00 Asia/Shanghai"
+    },
+    "cfm_dram_ddr4_16gb_3200": {
+      "price": 50,
+      "currency": "USD",
+      "spec": "DDR4 16Gb 3200",
+      "source_url": "https://www.chinaflashmarket.com/pricecenter",
+      "data_date": "2026-12-15 11:00 Asia/Shanghai"
+    },
+    "cfm_dram_ddr4_8gb_3200": {
+      "price": 22.4,
+      "currency": "USD",
+      "spec": "DDR4 8Gb 3200",
+      "source_url": "https://www.chinaflashmarket.com/pricecenter",
+      "data_date": "2026-12-15 11:00 Asia/Shanghai"
+    },
+    "cfm_dram_ddr5_udimm_16gb_5600_channel": {
+      "price": 190,
+      "currency": "USD",
+      "spec": "DDR5 UDIMM 16GB 5600 (channel)",
+      "source_url": "https://www.chinaflashmarket.com/pricecenter",
+      "data_date": "2026-12-15 11:00 Asia/Shanghai"
+    },
+    "cfm_dram_ddr5_udimm_16gb_6000_channel": {
+      "price": 191,
+      "currency": "USD",
+      "spec": "DDR5 UDIMM 16GB 6000 (channel)",
+      "source_url": "https://www.chinaflashmarket.com/pricecenter",
+      "data_date": "2026-12-15 11:00 Asia/Shanghai"
+    },
+    "cfm_dram_ddr4_udimm_16gb_3200_channel": {
+      "price": 75,
+      "currency": "USD",
+      "spec": "DDR4 UDIMM 16GB 3200 (channel)",
+      "source_url": "https://www.chinaflashmarket.com/pricecenter",
+      "data_date": "2026-12-15 11:00 Asia/Shanghai"
+    },
+    "cfm_dram_ddr4_udimm_32gb_3200_channel": {
+      "price": 175,
+      "currency": "USD",
+      "spec": "DDR4 UDIMM 32GB 3200 (channel)",
+      "source_url": "https://www.chinaflashmarket.com/pricecenter",
+      "data_date": "2026-12-15 11:00 Asia/Shanghai"
+    },
+    "cfm_server_ddr5_32gb": {
+      "price": 1100,
+      "currency": "USD",
+      "spec": "DDR5 RDIMM 32GB (server)",
+      "source_url": "https://www.chinaflashmarket.com/pricecenter",
+      "data_date": "2026-12-08 11:00 Asia/Shanghai"
+    },
+    "cfm_server_ddr5_64gb": {
+      "price": 1900,
+      "currency": "USD",
+      "spec": "DDR5 RDIMM 64GB (server)",
+      "source_url": "https://www.chinaflashmarket.com/pricecenter",
+      "data_date": "2026-12-08 11:00 Asia/Shanghai"
+    },
+    "cfm_server_ddr4_32gb": {
+      "price": 450,
+      "currency": "USD",
+      "spec": "DDR4 RDIMM 32GB 3200 (server)",
+      "source_url": "https://www.chinaflashmarket.com/pricecenter",
+      "data_date": "2026-12-08 11:00 Asia/Shanghai"
+    },
+    "ddrw_ddr5_chip_week": {
+      "price": 52.65,
+      "currency": "USD",
+      "spec": "DDR5 chip spot weekly avg (DRAMeXchange)",
+      "source_url": "https://ddrwatcher.com/briefs/week-2026-51",
+      "data_date": "2026-12-20 03:02 UTC (11:02 Asia/Shanghai)"
+    },
+    "ddrw_ddr4_chip_week": {
+      "price": 39.56,
+      "currency": "USD",
+      "spec": "DDR4 chip spot weekly avg (DRAMeXchange)",
+      "source_url": "https://ddrwatcher.com/briefs/week-2026-51",
+      "data_date": "2026-12-20 03:02 UTC (11:02 Asia/Shanghai)"
+    },
+    "ddrw_ddr5_module_week": {
+      "price": 243.69,
+      "currency": "USD",
+      "spec": "DDR5 module spot weekly avg",
+      "source_url": "https://ddrwatcher.com/briefs/week-2026-51",
+      "data_date": "2026-12-20 03:02 UTC (11:02 Asia/Shanghai)"
+    },
+    "nand_512gb_wafer_spot": {
+      "price": 10.069,
+      "currency": "USD",
+      "spec": "512Gb TLC wafer spot",
+      "source_url": "https://www.trendforce.cn/price/flash/flash_spot",
+      "data_date": "2026-12-07 14:40 Asia/Shanghai"
+    },
+    "nand_256gb_wafer_spot": {
+      "price": 12.696,
+      "currency": "USD",
+      "spec": "256Gb TLC wafer spot",
+      "source_url": "https://www.trendforce.cn/price/flash/flash_spot",
+      "data_date": "2026-12-07 14:40 Asia/Shanghai"
+    },
+    "nand_128gb_wafer_spot": {
+      "price": 9.967,
+      "currency": "USD",
+      "spec": "128Gb TLC wafer spot",
+      "source_url": "https://www.trendforce.cn/price/flash/flash_spot",
+      "data_date": "2026-12-07 14:40 Asia/Shanghai"
+    },
+    "nand_64gb_mlc_spot": {
+      "price": 45.087,
+      "currency": "USD",
+      "spec": "MLC 64Gb 8GBx8 flash spot",
+      "source_url": "https://www.trendforce.cn/price/flash/flash_spot",
+      "data_date": "2026-12-07 14:40 Asia/Shanghai"
+    },
+    "nand_32gb_mlc_spot": {
+      "price": 21.2,
+      "currency": "USD",
+      "spec": "MLC 32Gb 4GBx8 flash spot",
+      "source_url": "https://www.trendforce.cn/price/flash/flash_spot",
+      "data_date": "2026-12-07 14:40 Asia/Shanghai"
+    },
+    "nand_contract_nov_128gb_mlc": {
+      "price": 28.2,
+      "currency": "USD",
+      "spec": "NAND 128Gb 16Gx8 MLC (memory card/UFD)",
+      "source_url": "https://www.vlsi.kr/zh/nand-contract-first-decline-zh/",
+      "data_date": "2026-11-30"
+    },
+    "oem_ssd_contract_4q26_1tb": {
+      "price": 335.13,
+      "currency": "USD",
+      "spec": "1TB-mSATA/M.2 TLC PCIe-Value Grade",
+      "source_url": "https://www.trendforce.cn/price/flash/flash_spot",
+      "data_date": "2026-10-29 10:00 Asia/Shanghai (4Q26)"
+    },
+    "oem_ssd_contract_4q26_512gb": {
+      "price": 206.88,
+      "currency": "USD",
+      "spec": "512GB-mSATA/M.2 TLC PCIe-Value Grade",
+      "source_url": "https://www.trendforce.cn/price/flash/flash_spot",
+      "data_date": "2026-10-29 10:00 Asia/Shanghai (4Q26)"
+    },
+    "tf_ssd_street_990_pro_1tb": {
+      "price": 248,
+      "currency": "USD",
+      "spec": "Samsung 990 Pro PCIe 4.0 X4 1 TB",
+      "source_url": "https://www.trendforce.cn/price/flash/flash_spot",
+      "data_date": "2026-12-11 10:30 Asia/Shanghai"
+    },
+    "tf_ssd_street_us75_1tb": {
+      "price": 180.38,
+      "currency": "USD",
+      "spec": "Silicon Power US75 PCIe 4.0 X4 1 TB",
+      "source_url": "https://www.trendforce.cn/price/flash/flash_spot",
+      "data_date": "2026-12-11 10:30 Asia/Shanghai"
+    },
+    "tf_ssd_street_tp5000_1tb": {
+      "price": 135,
+      "currency": "USD",
+      "spec": "Kimtigo TP5000 PCIe 4.0 1 TB",
+      "source_url": "https://www.trendforce.cn/price/flash/flash_spot",
+      "data_date": "2026-12-11 10:30 Asia/Shanghai"
+    },
+    "tf_ssd_street_cs2150_2tb": {
+      "price": 370,
+      "currency": "USD",
+      "spec": "PNY CS2150 PCIe 5.0 X4 2 TB",
+      "source_url": "https://www.trendforce.cn/price/flash/flash_spot",
+      "data_date": "2026-12-11 10:30 Asia/Shanghai"
+    },
+    "tf_ssd_street_ultimate_su650_960gb": {
+      "price": 163.03,
+      "currency": "USD",
+      "spec": "ADATA Ultimate SU650 SATA 6.0 Gb/s 960 GB",
+      "source_url": "https://www.trendforce.cn/price/flash/flash_spot",
+      "data_date": "2026-12-11 10:30 Asia/Shanghai"
+    },
+    "cfm_ssd_pcie_4.0_1tb_industry": {
+      "price": 217,
+      "currency": "USD",
+      "spec": "SSD(PCIe 4.0) 1TB industry",
+      "source_url": "https://www.chinaflashmarket.com/pricecenter/ssd",
+      "data_date": "2026-12-15 11:00 Asia/Shanghai"
+    },
+    "cfm_ssd_pcie_4.0_2tb_industry": {
+      "price": 382,
+      "currency": "USD",
+      "spec": "SSD(PCIe 4.0) 2TB industry",
+      "source_url": "https://www.chinaflashmarket.com/pricecenter/ssd",
+      "data_date": "2026-12-15 11:00 Asia/Shanghai"
+    },
+    "cfm_ssd_pcie_3.0_1tb_industry": {
+      "price": 182,
+      "currency": "USD",
+      "spec": "SSD(PCIe 3.0) 1TB industry",
+      "source_url": "https://www.chinaflashmarket.com/pricecenter/ssd",
+      "data_date": "2026-12-15 11:00 Asia/Shanghai"
+    },
+    "cfm_ssd_sata_3_1tb_industry": {
+      "price": 152,
+      "currency": "USD",
+      "spec": "SSD(SATA 3) 1TB industry",
+      "source_url": "https://www.chinaflashmarket.com/pricecenter/ssd",
+      "data_date": "2026-12-15 11:00 Asia/Shanghai"
+    },
+    "cfm_ssd_pcie_4.0_1tb_channel": {
+      "price": 110,
+      "currency": "USD",
+      "spec": "SSD(PCIe 4.0) 1TB channel",
+      "source_url": "https://www.chinaflashmarket.com/pricecenter",
+      "data_date": "2026-12-15 11:00 Asia/Shanghai"
+    },
+    "cfm_ssd_pcie_4.0_2tb_channel": {
+      "price": 220,
+      "currency": "USD",
+      "spec": "SSD(PCIe 4.0) 2TB channel",
+      "source_url": "https://www.chinaflashmarket.com/pricecenter",
+      "data_date": "2026-12-15 11:00 Asia/Shanghai"
+    },
+    "cfm_ssd_pcie_3.0_1tb_channel": {
+      "price": 95,
+      "currency": "USD",
+      "spec": "SSD(PCIe 3.0) 1TB channel",
+      "source_url": "https://www.chinaflashmarket.com/pricecenter",
+      "data_date": "2026-12-15 11:00 Asia/Shanghai"
+    },
+    "cfm_wafer_512gb_tlc": {
+      "price": 14,
+      "currency": "USD",
+      "spec": "512Gb TLC wafer",
+      "source_url": "https://www.chinaflashmarket.com/pricecenter",
+      "data_date": "2026-12-18 18:00 Asia/Shanghai"
+    },
+    "hdd_contract_35in_1tb": {
+      "price": 74.5,
+      "currency": "USD",
+      "spec": "3.5in 1TB desktop HDD bulk contract Q4 2026",
+      "source_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=46aa449e-b8ed-410e-a661-22e214eb1140",
+      "data_date": "2026-12-15"
+    },
+    "hdd_contract_25in_1tb": {
+      "price": 66,
+      "currency": "USD",
+      "spec": "2.5in 1TB HDD bulk contract Q4 2026",
+      "source_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=46aa449e-b8ed-410e-a661-22e214eb1140",
+      "data_date": "2026-12-15"
+    },
+    "hdd_nearline_contract_qoq": {
+      "price": null,
+      "currency": "USD",
+      "spec": "Nearline HDD",
+      "source_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=46aa449e-b8ed-410e-a661-22e214eb1140",
+      "data_date": "2026-12-15"
+    },
+    "dram_r_ddr5_kingston_beast": {
+      "price": 3349,
+      "currency": "CNY",
+      "spec": "32GB(16GB*2) 黑色",
+      "source_url": "https://compare.fenxianglife.com/p/kingston-fury-ddr5-6000-cl36-tywp7uj5vq.html",
+      "data_date": "2026-12-20 02:26 Asia/Shanghai"
+    },
+    "dram_r_ddr5_jinbaida_yinjue": {
+      "price": 3099,
+      "currency": "CNY",
+      "spec": "32GB(16GB*2)",
+      "source_url": "https://compare.fenxianglife.com/p/be6fc362b-ddr5-6000-cl36-lak4frboop.html",
+      "data_date": "2026-12-20 01:40 Asia/Shanghai"
+    },
+    "dram_r_ddr5_adata_d300": {
+      "price": 3589,
+      "currency": "CNY",
+      "spec": "32GB(16GB*2) 黑色 海力士M-Die",
+      "source_url": "https://compare.fenxianglife.com/p/b7f86f7ae-xpg-d300-ddr5-6000-cl30-4lyufkjdhw.html",
+      "data_date": "2026-12-20 02:58 Asia/Shanghai"
+    },
+    "dram_r_ddr4_kingston_fury": {
+      "price": 779,
+      "currency": "CNY",
+      "spec": "16GB",
+      "source_url": "https://compare.fenxianglife.com/p/kingston-fury-ddr4-3200-z3scogjsau.html",
+      "data_date": "2026-12-20 02:50 Asia/Shanghai"
+    },
+    "dram_r_ddr4_jinbaida_yinjue": {
+      "price": 1199,
+      "currency": "CNY",
+      "spec": "32GB(16GB*2)",
+      "source_url": "https://compare.fenxianglife.com/p/be6fc362b-ddr4-3200-cl16-swmizsbsqz.html",
+      "data_date": "2026-12-20 02:58 Asia/Shanghai",
+      "note": "2026-12-19 页面首屏主规格切换为 16GB(8GB*2)；跟踪规格仍为 32GB(16GB*2)，取报价表中该规格最低券后价"
+    },
+    "dram_r_ddr4_adata_wzqh": {
+      "price": 369,
+      "currency": "CNY",
+      "spec": "8GB",
+      "source_url": "https://compare.fenxianglife.com/p/b7f86f7ae-ddr4-3200-yeotgzfl36.html",
+      "data_date": "2026-12-20 02:57 Asia/Shanghai"
+    },
+    "hdd_r_seagate_barracuda_4tb": {
+      "price": 823,
+      "currency": "CNY",
+      "spec": "4TB 256MB SMR 5400rpm",
+      "source_url": "https://compare.fenxianglife.com/p/seagate-3-5-auyoilkcg6.html",
+      "data_date": "2026-12-20 07:31 Asia/Shanghai"
+    },
+    "hdd_r_wd_blue_2tb": {
+      "price": 877,
+      "currency": "CNY",
+      "spec": "2TB 64MB CMR 5400rpm",
+      "source_url": "https://compare.fenxianglife.com/p/wd-3-5-ndezhuluqu.html",
+      "data_date": "2026-12-20 10:07 Asia/Shanghai"
+    },
+    "hdd_r_wd_redplus_4tb": {
+      "price": 1158.05,
+      "currency": "CNY",
+      "spec": "4TB 256MB",
+      "source_url": "https://compare.fenxianglife.com/p/wd-plus-3-5-udddwu6tdj.html",
+      "data_date": "2026-12-20 07:16 Asia/Shanghai"
+    },
+    "hdd_r_seagate_ironwolf_4tb": {
+      "price": 986,
+      "currency": "CNY",
+      "spec": "4TB 5400rpm",
+      "source_url": "https://compare.fenxianglife.com/p/seagate-3-5-ebkmrvmq4i.html",
+      "data_date": "2026-12-20 10:07 Asia/Shanghai",
+      "note": "2026-12-20 最低券后价 ¥1,149→¥986（-14.19%），仅新增一家天猫旗舰店报价 ¥986；次低仍为昨日最低的天猫专营店 ¥1,149，其余报价 ¥1,159–¥1,169 不变。判为单店跳动，不作市场趋势"
+    },
+    "hdd_r_seagate_exos_x18_16tb": {
+      "price": 3450,
+      "currency": "CNY",
+      "spec": "16TB",
+      "source_url": "https://compare.fenxianglife.com/p/seagate-exos-x18-r2fuxrebo3.html",
+      "data_date": "2026-12-20 07:16 Asia/Shanghai"
+    },
+    "hdd_r_wd_hc550_18tb": {
+      "price": 3266,
+      "currency": "CNY",
+      "spec": "18TB",
+      "source_url": "https://compare.fenxianglife.com/p/wd-hc550-4cme3jfiaa.html",
+      "data_date": "2026-12-20 07:17 Asia/Shanghai",
+      "note": "2026-12-20 最低券后价 ¥4,599→¥3,266（-28.98%），来自新出现的淘宝第三方店铺（¥3,266、¥3,750，含官方立减）；昨日最低的京东专营店仍为 ¥4,599。判为单店跳动，不作市场趋势"
+    },
+    "hdd_r_toshiba_mg08_4tb": {
+      "price": 2699,
+      "currency": "CNY",
+      "spec": "4TB 256MB",
+      "source_url": "https://compare.fenxianglife.com/p/bab688518-mg08-q33ixtbya3.html",
+      "data_date": "2026-12-20 07:31 Asia/Shanghai"
+    },
+    "ssd_r_samsung_990pro_2tb": {
+      "price": 1969,
+      "currency": "CNY",
+      "spec": "2TB",
+      "source_url": "https://compare.fenxianglife.com/p/samsung-990-pro-euljopopc2.html",
+      "data_date": "2026-12-20 02:50 Asia/Shanghai"
+    },
+    "ssd_r_kingston_kc3000_1tb": {
+      "price": 999,
+      "currency": "CNY",
+      "spec": "1TB",
+      "source_url": "https://compare.fenxianglife.com/p/kingston-kc3000-o7s562ozn6.html",
+      "data_date": "2026-12-20 10:08 Asia/Shanghai"
+    },
+    "ssd_r_zhitai_ti600_1tb": {
+      "price": 798,
+      "currency": "CNY",
+      "spec": "1TB",
+      "source_url": "https://compare.fenxianglife.com/p/zhitai-ti600-6krwtsloax.html",
+      "data_date": "2026-12-20 02:58 Asia/Shanghai"
+    },
+    "ssd_r_zhitai_tiplus7100_1tb": {
+      "price": 894,
+      "currency": "CNY",
+      "spec": "1TB",
+      "source_url": "https://compare.fenxianglife.com/p/zhitai-tiplus-7100-t2xfwe442i.html",
+      "data_date": "2026-12-20 02:58 Asia/Shanghai",
+      "note": "2026-12-20 最低券后价 ¥919→¥894（-2.72%），仅一家京东第三方店铺；次低仍为 ¥919。低于 5%"
+    }
+  },
+  "sources": [
+    {
+      "name": "TrendForce DRAM 价格页",
+      "url": "https://www.trendforce.cn/price/dram/dram_spot",
+      "status": "ok"
+    },
+    {
+      "name": "TrendForce NAND/SSD 价格页",
+      "url": "https://www.trendforce.cn/price/flash/flash_spot",
+      "status": "ok"
+    },
+    {
+      "name": "DRAMeXchange 首页",
+      "url": "https://dramexchange.com/",
+      "status": "ok"
+    },
+    {
+      "name": "CFM 闪存市场 报价中心",
+      "url": "https://www.chinaflashmarket.com/pricecenter",
+      "status": "ok"
+    },
+    {
+      "name": "CFM SSD(行业)",
+      "url": "https://www.chinaflashmarket.com/pricecenter/ssd",
+      "status": "ok"
+    },
+    {
+      "name": "DDRWatcher weekly brief",
+      "url": "https://ddrwatcher.com/briefs/week-2026-51",
+      "status": "ok（week-2026-51，更新至 2026-12-20 03:02 UTC / 11:02 Asia/Shanghai）；week-2026-52 仍 404"
+    },
+    {
+      "name": "粉象比价 商品页 x17（京东/天猫/淘宝券后价聚合）",
+      "url": "https://compare.fenxianglife.com/c/neicun.html",
+      "status": "ok"
+    },
+    {
+      "name": "Seoul Economic Daily 11 月合约价",
+      "url": "https://en.sedaily.com/market/2026/11/30/dram-price-growth-slows-to-18-percent-in-november-as-nand",
+      "status": "ok"
+    },
+    {
+      "name": "VLSI Korea NAND 合约价",
+      "url": "https://www.vlsi.kr/zh/nand-contract-first-decline-zh/",
+      "status": "ok"
+    },
+    {
+      "name": "MoneyDJ HDD 合约价（引日经）",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=46aa449e-b8ed-410e-a661-22e214eb1140",
+      "status": "ok"
+    },
+    {
+      "name": "财联社 DDR5 现货",
+      "url": "https://www.cls.cn/detail/2560960",
+      "status": "ok"
+    },
+    {
+      "name": "财联社 NAND 现货暴跌",
+      "url": "https://api3.cls.cn/share/article/2559797",
+      "status": "ok"
+    },
+    {
+      "name": "ZOL DDR5 颗粒连跌",
+      "url": "https://news.zol.com.cn/1282/12821304.html",
+      "status": "ok"
+    },
+    {
+      "name": "闪德资讯 五十周",
+      "url": "https://www.0101ssd.com/a/14652",
+      "status": "ok"
+    },
+    {
+      "name": "博客园 上岸有大鱼 存储周报 12.04-12.11",
+      "url": "https://www.cnblogs.com/XianMa/p/23938618",
+      "status": "ok"
+    },
+    {
+      "name": "博客园 上岸有大鱼 内存 12/11",
+      "url": "https://www.cnblogs.com/XianMa/p/23938419",
+      "status": "ok"
+    },
+    {
+      "name": "同花顺 行业追踪 12/8-12/14",
+      "url": "https://field.10jqka.com.cn/20261214/c682857329.shtml",
+      "status": "ok"
+    },
+    {
+      "name": "京东商品页 item.jd.com",
+      "url": "https://item.jd.com/100012043978.html",
+      "status": "failed: 返回'请您使用高版本浏览器'页面，无价格"
+    },
+    {
+      "name": "京东价格接口 p.3.cn",
+      "url": "https://p.3.cn/prices/mgets",
+      "status": "failed: 连接失败 (curl 000)"
+    },
+    {
+      "name": "ZOL 产品库列表（参考价）",
+      "url": "https://detail.zol.com.cn/memory/",
+      "status": "fetched but not used: 参考价明显滞后（如金百达银爵 32G DDR5-6000 参考价 ¥1,059），不作现价"
+    },
+    {
+      "name": "CFM pricecenter/nand",
+      "url": "https://www.chinaflashmarket.com/pricecenter/nand",
+      "status": "failed: 404（改用 pricecenter 首页）"
+    },
+    {
+      "name": "iandeeptech DRAM/NAND 合约价追踪",
+      "url": "https://iandeeptech.com/en/dram-nand-price-tracker/",
+      "status": "ok：现货仍为 12-18（DDR5 16Gb $51.333），合约价仍为 11 月，下次 12 月合约价发布 12/31"
+    },
+    {
+      "name": "CHOSUNBIZ 服务器 DRAM 现货",
+      "url": "https://biz.chosun.com/en/en-it/2026/12/18/5MEU3PTGLRHZ5KZ2LHF6FOBK4A/",
+      "status": "ok：DDR5 32GB RDIMM 现货 $1,365（12/7），无新合约价数字"
+    },
+    {
+      "name": "新浪/快科技 内存SSD现货",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-18/doc-inkephqs6091489.shtml",
+      "status": "ok：转述 TrendForce 现货跌幅，无新合约价数字"
+    }
+  ],
+  "tracked_retail_urls": {
+    "dram_r_ddr5_kingston_beast": "https://compare.fenxianglife.com/p/kingston-fury-ddr5-6000-cl36-tywp7uj5vq.html",
+    "dram_r_ddr5_jinbaida_yinjue": "https://compare.fenxianglife.com/p/be6fc362b-ddr5-6000-cl36-lak4frboop.html",
+    "dram_r_ddr5_adata_d300": "https://compare.fenxianglife.com/p/b7f86f7ae-xpg-d300-ddr5-6000-cl30-4lyufkjdhw.html",
+    "dram_r_ddr4_kingston_fury": "https://compare.fenxianglife.com/p/kingston-fury-ddr4-3200-z3scogjsau.html",
+    "dram_r_ddr4_jinbaida_yinjue": "https://compare.fenxianglife.com/p/be6fc362b-ddr4-3200-cl16-swmizsbsqz.html",
+    "dram_r_ddr4_adata_wzqh": "https://compare.fenxianglife.com/p/b7f86f7ae-ddr4-3200-yeotgzfl36.html",
+    "hdd_r_seagate_barracuda_4tb": "https://compare.fenxianglife.com/p/seagate-3-5-auyoilkcg6.html",
+    "hdd_r_wd_blue_2tb": "https://compare.fenxianglife.com/p/wd-3-5-ndezhuluqu.html",
+    "hdd_r_wd_redplus_4tb": "https://compare.fenxianglife.com/p/wd-plus-3-5-udddwu6tdj.html",
+    "hdd_r_seagate_ironwolf_4tb": "https://compare.fenxianglife.com/p/seagate-3-5-ebkmrvmq4i.html",
+    "hdd_r_seagate_exos_x18_16tb": "https://compare.fenxianglife.com/p/seagate-exos-x18-r2fuxrebo3.html",
+    "hdd_r_wd_hc550_18tb": "https://compare.fenxianglife.com/p/wd-hc550-4cme3jfiaa.html",
+    "hdd_r_toshiba_mg08_4tb": "https://compare.fenxianglife.com/p/bab688518-mg08-q33ixtbya3.html",
+    "ssd_r_samsung_990pro_2tb": "https://compare.fenxianglife.com/p/samsung-990-pro-euljopopc2.html",
+    "ssd_r_kingston_kc3000_1tb": "https://compare.fenxianglife.com/p/kingston-kc3000-o7s562ozn6.html",
+    "ssd_r_zhitai_ti600_1tb": "https://compare.fenxianglife.com/p/zhitai-ti600-6krwtsloax.html",
+    "ssd_r_zhitai_tiplus7100_1tb": "https://compare.fenxianglife.com/p/zhitai-tiplus-7100-t2xfwe442i.html"
+  }
+}

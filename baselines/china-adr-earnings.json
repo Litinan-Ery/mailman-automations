@@ -1,0 +1,11 @@
+{
+  "routine_id": "china-adr-earnings",
+  "routine_name": "盯主要中概股财报",
+  "timezone": "Asia/Shanghai",
+  "initialized_at": "2026-12-21T12:34:00+08:00",
+  "last_run_at": null,
+  "last_notified_at": null,
+  "status": "needs_initial_baseline",
+  "reported_items": [],
+  "notes": "首次运行请建立当前最新基线并写回本文件；后续运行严格对比 reported_items，仅报告实质增量并去重（仅保留最近 60 天或最新 200 条记录以防文件无限膨胀）。"
+}
